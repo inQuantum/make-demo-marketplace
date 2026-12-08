@@ -1,0 +1,48 @@
+{
+  "mcpServers": {
+    "server-01": {
+      "type": "http",
+      "url": "https://mcp01.example.com/mcp"
+    },
+    "server-02": {
+      "type": "http",
+      "url": "https://mcp02.example.com/mcp"
+    },
+    "server-03": {
+      "type": "http",
+      "url": "https://mcp03.example.com/mcp"
+    },
+    "server-04": {
+      "type": "http",
+      "url": "https://mcp04.example.com/mcp"
+    },
+    "server-05": {
+      "type": "http",
+      "url": "https://mcp05.example.com/mcp"
+    },
+    "server-06": {
+      "type": "http",
+      "url": "https://mcp06.example.com/mcp"
+    },
+    "server-07": {
+      "type": "http",
+      "url": "https://mcp07.example.com/mcp"
+    },
+    "server-08": {
+      "type": "http",
+      "url": "https://mcp08.example.com/mcp"
+    },
+    "server-09": {
+      "type": "http",
+      "url": "https://mcp09.example.com/mcp"
+    },
+    "server-10": {
+      "type": "http",
+      "url": "https://mcp10.example.com/mcp"
+    },
+    "server-11": {
+      "type": "http",
+      "url": "https://mcp11.example.com/mcp"
+    }
+  }
+}

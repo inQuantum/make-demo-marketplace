@@ -16,150 +16,68 @@
       "source": "./plugins/research-desk"
     },
     {
-      "name": "external-01",
+      "name": "no-manifest",
+      "description": "Folder without plugin.json",
+      "source": "./plugins/no-manifest"
+    },
+    {
+      "name": "broken-manifest",
+      "description": "plugin.json is not valid JSON",
+      "source": "./plugins/broken-manifest"
+    },
+    {
+      "name": "manifest-without-name",
+      "description": "plugin.json has no name",
+      "source": "./plugins/manifest-without-name"
+    },
+    {
+      "name": "too-many-mcp-servers",
+      "description": "11 MCP servers, the cap is 10",
+      "source": "./plugins/too-many-mcp-servers"
+    },
+    {
+      "name": "too-many-skill-folders",
+      "description": "11 skill folders, the cap is 10",
+      "source": "./plugins/too-many-skill-folders"
+    },
+    {
+      "name": "missing-folder",
+      "description": "Points at a folder that does not exist",
+      "source": "./plugins/does-not-exist"
+    },
+    {
+      "name": "path-escape",
+      "description": "Points outside the repository",
+      "source": "../outside"
+    },
+    {
+      "name": "npm-package",
+      "description": "An npm source",
       "source": {
-        "source": "github",
-        "repo": "inQuantum/sync-test-repo-01"
+        "source": "npm",
+        "package": "@acme/plugin"
       }
     },
     {
-      "name": "external-02",
-      "source": {
-        "source": "github",
-        "repo": "inQuantum/sync-test-repo-02"
-      }
+      "name": "no-source",
+      "description": "No source at all"
     },
     {
-      "name": "external-03",
-      "source": {
-        "source": "github",
-        "repo": "inQuantum/sync-test-repo-03"
-      }
+      "description": "Entry without a name",
+      "source": "./plugins/research-desk"
     },
     {
-      "name": "external-04",
-      "source": {
-        "source": "github",
-        "repo": "inQuantum/sync-test-repo-04"
-      }
+      "name": "research-desk",
+      "description": "Duplicate name",
+      "source": "./plugins/research-desk"
     },
     {
-      "name": "external-05",
+      "name": "pinned-source",
+      "description": "Team catalogs may not pin",
       "source": {
         "source": "github",
-        "repo": "inQuantum/sync-test-repo-05"
-      }
-    },
-    {
-      "name": "external-06",
-      "source": {
-        "source": "github",
-        "repo": "inQuantum/sync-test-repo-06"
-      }
-    },
-    {
-      "name": "external-07",
-      "source": {
-        "source": "github",
-        "repo": "inQuantum/sync-test-repo-07"
-      }
-    },
-    {
-      "name": "external-08",
-      "source": {
-        "source": "github",
-        "repo": "inQuantum/sync-test-repo-08"
-      }
-    },
-    {
-      "name": "external-09",
-      "source": {
-        "source": "github",
-        "repo": "inQuantum/sync-test-repo-09"
-      }
-    },
-    {
-      "name": "external-10",
-      "source": {
-        "source": "github",
-        "repo": "inQuantum/sync-test-repo-10"
-      }
-    },
-    {
-      "name": "external-11",
-      "source": {
-        "source": "github",
-        "repo": "inQuantum/sync-test-repo-11"
-      }
-    },
-    {
-      "name": "external-12",
-      "source": {
-        "source": "github",
-        "repo": "inQuantum/sync-test-repo-12"
-      }
-    },
-    {
-      "name": "external-13",
-      "source": {
-        "source": "github",
-        "repo": "inQuantum/sync-test-repo-13"
-      }
-    },
-    {
-      "name": "external-14",
-      "source": {
-        "source": "github",
-        "repo": "inQuantum/sync-test-repo-14"
-      }
-    },
-    {
-      "name": "external-15",
-      "source": {
-        "source": "github",
-        "repo": "inQuantum/sync-test-repo-15"
-      }
-    },
-    {
-      "name": "external-16",
-      "source": {
-        "source": "github",
-        "repo": "inQuantum/sync-test-repo-16"
-      }
-    },
-    {
-      "name": "external-17",
-      "source": {
-        "source": "github",
-        "repo": "inQuantum/sync-test-repo-17"
-      }
-    },
-    {
-      "name": "external-18",
-      "source": {
-        "source": "github",
-        "repo": "inQuantum/sync-test-repo-18"
-      }
-    },
-    {
-      "name": "external-19",
-      "source": {
-        "source": "github",
-        "repo": "inQuantum/sync-test-repo-19"
-      }
-    },
-    {
-      "name": "external-20",
-      "source": {
-        "source": "github",
-        "repo": "inQuantum/sync-test-repo-20"
-      }
-    },
-    {
-      "name": "external-21",
-      "source": {
-        "source": "github",
-        "repo": "inQuantum/sync-test-repo-21"
+        "repo": "inQuantum/make-demo-marketplace",
+        "ref": "main"
       }
     }
   ]

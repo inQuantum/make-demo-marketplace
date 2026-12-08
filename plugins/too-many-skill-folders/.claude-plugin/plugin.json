@@ -1,0 +1,16 @@
+{
+  "name": "too-many-skill-folders",
+  "skills": [
+    "./skills/s01",
+    "./skills/s02",
+    "./skills/s03",
+    "./skills/s04",
+    "./skills/s05",
+    "./skills/s06",
+    "./skills/s07",
+    "./skills/s08",
+    "./skills/s09",
+    "./skills/s10",
+    "./skills/s11"
+  ]
+}
