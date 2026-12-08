@@ -1,0 +1,6 @@
+{
+  "name": "media-check",
+  "version": "1.0.0",
+  "description": "Checks that a skill's bundled text and image files reach the agent.",
+  "author": { "name": "Make" }
+}

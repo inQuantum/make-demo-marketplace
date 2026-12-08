@@ -16,6 +16,13 @@
       "source": "./plugins/research-desk"
     },
     {
+      "name": "media-check",
+      "displayName": "Media Check",
+      "description": "A skill whose bundled text and image the agent must read.",
+      "category": "testing",
+      "source": "./plugins/media-check"
+    },
+    {
       "name": "no-manifest",
       "description": "Folder without plugin.json",
       "source": "./plugins/no-manifest"
