@@ -63,6 +63,27 @@
       "description": "No source at all"
     },
     {
+      "name": "marks-showcase",
+      "displayName": "Marks Showcase",
+      "description": "Every kind of preview mark.",
+      "category": "testing",
+      "source": "./plugins/marks-showcase"
+    },
+    {
+      "name": "skill-edge-cases",
+      "displayName": "Skill Edge Cases",
+      "description": "Some skills are skipped.",
+      "category": "testing",
+      "source": "./plugins/skill-edge-cases"
+    },
+    {
+      "name": "quiet-plugin",
+      "displayName": "Quiet Plugin",
+      "description": "No marks.",
+      "category": "testing",
+      "source": "./plugins/quiet-plugin"
+    },
+    {
       "description": "Entry without a name",
       "source": "./plugins/research-desk"
     },
