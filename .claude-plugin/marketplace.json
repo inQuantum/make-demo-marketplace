@@ -1,15 +1,49 @@
 {
   "name": "make-demo-plugins",
   "description": "A small marketplace used to demo Plugins in Make AI Agents.",
-  "owner": { "name": "Make" },
+  "owner": {
+    "name": "Make"
+  },
   "plugins": [
     {
       "name": "research-desk",
       "displayName": "Research Desk",
       "description": "Researches a company, product or repository on demand and writes it up to a fixed shape.",
       "category": "research",
-      "author": { "name": "Make" },
+      "author": {
+        "name": "Make"
+      },
       "source": "./plugins/research-desk"
+    },
+    {
+      "name": "logo-alpha",
+      "displayName": "Logo Alpha",
+      "description": "Logo Alpha: a plugin whose logo the cleanup test watches.",
+      "category": "testing",
+      "author": {
+        "name": "Make"
+      },
+      "source": "./plugins/logo-alpha"
+    },
+    {
+      "name": "logo-beta",
+      "displayName": "Logo Beta",
+      "description": "Logo Beta: a plugin whose logo the cleanup test watches.",
+      "category": "testing",
+      "author": {
+        "name": "Make"
+      },
+      "source": "./plugins/logo-beta"
+    },
+    {
+      "name": "logo-gamma",
+      "displayName": "Logo Gamma",
+      "description": "Logo Gamma: a plugin whose logo the cleanup test watches.",
+      "category": "testing",
+      "author": {
+        "name": "Make"
+      },
+      "source": "./plugins/logo-gamma"
     }
   ]
 }

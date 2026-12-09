@@ -1,0 +1,9 @@
+{
+  "name": "logo-alpha",
+  "version": "1.0.0",
+  "description": "Logo Alpha: a plugin whose logo the cleanup test watches.",
+  "author": {
+    "name": "Make"
+  },
+  "icon": "logo.svg"
+}
