@@ -1,9 +1,0 @@
-{
-  "name": "logo-beta",
-  "version": "1.0.0",
-  "description": "Logo Beta: a plugin whose logo the cleanup test watches.",
-  "author": {
-    "name": "Make"
-  },
-  "icon": "logo.svg"
-}
