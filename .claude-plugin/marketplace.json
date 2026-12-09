@@ -16,16 +16,6 @@
       "source": "./plugins/research-desk"
     },
     {
-      "name": "logo-alpha",
-      "displayName": "Logo Alpha",
-      "description": "Logo Alpha: a plugin whose logo the cleanup test watches.",
-      "category": "testing",
-      "author": {
-        "name": "Make"
-      },
-      "source": "./plugins/logo-alpha"
-    },
-    {
       "name": "logo-gamma",
       "displayName": "Logo Gamma",
       "description": "Logo Gamma: a plugin whose logo the cleanup test watches.",
